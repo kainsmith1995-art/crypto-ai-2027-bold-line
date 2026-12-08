@@ -2,7 +2,7 @@ from pathlib import Path
 
 
 PREDICTION = (
-    "By December 2027, autonomous AI agents will settle over half of machine-to-machine commerce in stablecoins, making software—not people—crypto’s first mass user."
+    "In 2027, AI agents will pay one another in stablecoins through open protocols, and machine-to-machine commerce—not human speculation—will become crypto’s dominant use."
 )
 
 Path("/output").mkdir(parents=True, exist_ok=True)
